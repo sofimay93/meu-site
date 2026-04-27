@@ -1,18 +1,48 @@
-# This .gitignore is appropriate for repositories deployed to GitHub Pages and using
-# a Gemfile as specified at https://github.com/github/pages-gem#conventional
 
-# Basic Jekyll gitignores (synchronize to Jekyll.gitignore)
-_site/
-.sass-cache/
-.jekyll-cache/
-.jekyll-metadata
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
 
-# Additional Ruby/bundler ignore for when you run: bundle install
-/vendor
+  <body>
+    <h1 id="title">A irmã mais bonita</h1>
+    <p id="description">coloque algumas informações antes</p>
 
-# Specific ignore for GitHub Pages
-# GitHub Pages will always use its own deployed version of pages-gem
-# This means GitHub Pages will NOT use your Gemfile.lock and therefore it is
-# counterproductive to check this file into the repository.
-# Details at https://github.com/github/pages-gem/issues/768
-Gemfile.lock
+    <form id="survey-form" action="https://formspree.io/f/xaqazbyw" method="POST">
+      
+      <label id="name-label" for="name">Seu nome</label>
+      <input id="name" name="name" placeholder="Digite seu nome" type="text" required>
+
+      <label id="email-label" for="email">Seu email</label>
+      <input id="email" name="email" placeholder="Seu email" type="email" required> 
+
+      <label id="number-label" for="number">Seu número</label>
+ <input id="telefone" name="telefone" type="tel" placeholder="(11) 99999-9999" required>
+
+
+      <label for="dropdown">Escolha um nome</label>
+      <select id="dropdown" name="opcao">
+        <option value="sofia">Sofia</option>
+        <option value="junior">Junior</option>
+        <option value="ila">Ila</option>
+      </select>
+
+      <p>Gênero:</p>
+      <input type="radio" name="genero" value="masculino"> Masculino
+      <input type="radio" name="genero" value="feminino"> Feminino 
+
+      <p>Outras opções:</p>
+      <input type="checkbox" name="extra" value="nao_informar"> Prefiro não informar
+      <input type="checkbox" name="extra" value="outro"> Outro
+
+      <p>Comentário:</p>
+      <textarea name="comentario" placeholder="Digite sua resposta agora"></textarea>
+
+      <br><br>
+      <input type="submit" id="submit" value="Enviar">
+
+    </form>
+  </body>
+</html>
